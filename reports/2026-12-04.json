@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-04",
+  "total_trades": 10,
+  "total_buys": 5,
+  "total_sells": 5,
+  "matched_trades": 5,
+  "open_positions": 0,
+  "open_exposure": 0,
+  "realised_pnl": 1215.64,
+  "win_rate": 80.0,
+  "profitable": 4,
+  "losing": 1,
+  "avg_profit": 358.3,
+  "avg_loss": -217.54,
+  "best_trade": {
+    "stock": "Eclerx",
+    "symbol": "ECLERX-EQ",
+    "buy_price": 1537.5,
+    "sell_price": 1587.0,
+    "qty": 13,
+    "buy_time": "11:12:00",
+    "sell_time": "15:15:27",
+    "rsi_buy": 59.2,
+    "rsi_sell": 0.0,
+    "pnl": 643.5,
+    "result": "PROFIT"
+  },
+  "worst_trade": {
+    "stock": "Canhlife",
+    "symbol": "CANHLIFE-EQ",
+    "buy_price": 133.37,
+    "sell_price": 131.91,
+    "qty": 149,
+    "buy_time": "11:12:00",
+    "sell_time": "15:15:12",
+    "rsi_buy": 52.93,
+    "rsi_sell": 0.0,
+    "pnl": -217.54,
+    "result": "LOSS"
+  },
+  "most_active": [
+    [
+      "Canhlife",
+      2
+    ],
+    [
+      "Rblbank",
+      2
+    ],
+    [
+      "Doms",
+      2
+    ],
+    [
+      "Eclerx",
+      2
+    ],
+    [
+      "J&Kbank",
+      2
+    ]
+  ],
+  "matched": [
+    {
+      "stock": "Canhlife",
+      "symbol": "CANHLIFE-EQ",
+      "buy_price": 133.37,
+      "sell_price": 131.91,
+      "qty": 149,
+      "buy_time": "11:12:00",
+      "sell_time": "15:15:12",
+      "rsi_buy": 52.93,
+      "rsi_sell": 0.0,
+      "pnl": -217.54,
+      "result": "LOSS"
+    },
+    {
+      "stock": "Rblbank",
+      "symbol": "RBLBANK-EQ",
+      "buy_price": 399.4,
+      "sell_price": 409.0,
+      "qty": 50,
+      "buy_time": "11:12:00",
+      "sell_time": "15:15:16",
+      "rsi_buy": 67.47,
+      "rsi_sell": 0.0,
+      "pnl": 480.0,
+      "result": "PROFIT"
+    },
+    {
+      "stock": "Doms",
+      "symbol": "DOMS-EQ",
+      "buy_price": 2237.5,
+      "sell_price": 2267.5,
+      "qty": 8,
+      "buy_time": "11:12:00",
+      "sell_time": "15:15:17",
+      "rsi_buy": 60.88,
+      "rsi_sell": 0.0,
+      "pnl": 240.0,
+      "result": "PROFIT"
+    },
+    {
+      "stock": "Eclerx",
+      "symbol": "ECLERX-EQ",
+      "buy_price": 1537.5,
+      "sell_price": 1587.0,
+      "qty": 13,
+      "buy_time": "11:12:00",
+      "sell_time": "15:15:27",
+      "rsi_buy": 59.2,
+      "rsi_sell": 0.0,
+      "pnl": 643.5,
+      "result": "PROFIT"
+    },
+    {
+      "stock": "J&Kbank",
+      "symbol": "J&KBANK-EQ",
+      "buy_price": 148.58,
+      "sell_price": 149.1,
+      "qty": 134,
+      "buy_time": "11:12:00",
+      "sell_time": "15:15:38",
+      "rsi_buy": 68.55,
+      "rsi_sell": 0.0,
+      "pnl": 69.68,
+      "result": "PROFIT"
+    }
+  ],
+  "open_positions_detail": []
+}
